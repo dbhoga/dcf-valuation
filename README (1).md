@@ -2,16 +2,26 @@
 
 A Python tool that values any public company with a discounted cash flow (DCF) model. It pulls live financials from Yahoo Finance, builds a 5-year free cash flow projection, calculates WACC from scratch, and compares the implied share price with the current market price.
 
-![DCF output](AAPL_dcf.png)
 
 ## Results
 
-<!-- Fill in after running -->
-| Company | Implied price | Market price | Upside | Verdict |
-|---|---|---|---|---|
-| Apple (AAPL) | $X | $X | X% | X |
-| Microsoft (MSFT) | $X | $X | X% | X |
-| Ford (F) | $X | $X | X% | X |
+| Company | Implied price | Market price | Upside | WACC | Verdict |
+|---|---|---|---|---|---|
+| Apple (AAPL) | $122.32 | $346.12 | -64.7% | 10.9% | Overvalued |
+| Microsoft (MSFT) | $133.45 | $467.84 | -71.5% | 10.6% | Overvalued |
+| Ford (F) | $51.68 | $11.20 | +361.7% | 6.5% | Model breaks down (see below) |
+
+**What the results show:**
+
+- **Apple and Microsoft** come out 65–70% below market price. That doesn't mean the market is wrong. It means investors are pricing in growth well beyond what historical revenue and a 2.5% terminal rate assume. Working backward, the market is implying either much faster long-run growth or a much lower discount rate than CAPM gives.
+- **Ford** shows how a mechanical DCF can fail. Most of Ford's ~$140B of debt belongs to Ford Credit, its auto-lending arm. That cheap financing debt pulls WACC down to 6.5% even though Ford's cost of equity is 15.6%. Lending businesses should be valued separately, so this result isn't a real buy signal.
+- Terminal value makes up 68–83% of enterprise value in all three, which is why the sensitivity table matters more than any single number.
+
+## Charts
+
+![Apple DCF](AAPL_dcf.png)
+![Microsoft DCF](MSFT_dcf.png)
+![Ford DCF](F_dcf.png)
 
 ## How it works
 
