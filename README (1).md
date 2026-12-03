@@ -19,9 +19,12 @@ A Python tool that values any public company with a discounted cash flow (DCF) m
 
 ## Charts
 
-![Apple DCF](AAPL_dcf.png)
-![Microsoft DCF](MSFT_dcf.png)
-![Ford DCF](F_dcf.png)
+<img width="1950" height="750" alt="AAPL_dcf" src="https://github.com/user-attachments/assets/0eb78af4-3733-450d-8aa1-3a2ede68a929" />
+<img width="1950" height="750" alt="F_dcf" src="https://github.com/user-attachments/assets/f91a2abd-c58d-425c-9042-b8b44a7ee34d" />
+<img width="1950" height="750" alt="MSFT_dcf" src="https://github.com/user-attachments/assets/9bdc74d1-a56c-4ba3-a206-492fb1a5856e" />
+
+
+
 
 ## How it works
 
